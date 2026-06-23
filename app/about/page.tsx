@@ -1,15 +1,28 @@
-import Header from "@/components/layout/header"
-import Footer from "@/components/layout/footer"
-import CustomBreadcrumb from "@/components/ui/custom-breadcrumb"
-import Services from "@/components/home/services"
-import { Store, DollarSign, ShoppingBag, Coins, Twitter, Instagram, Linkedin } from "lucide-react"
+import Header from "@/components/layout/header";
+import Footer from "@/components/layout/footer";
+import CustomBreadcrumb from "@/components/ui/custom-breadcrumb";
+import Services from "@/components/home/services";
+import {
+  Store,
+  DollarSign,
+  ShoppingBag,
+  Coins,
+  Twitter,
+  Instagram,
+  Linkedin,
+} from "lucide-react";
 
 const stats = [
   { icon: Store, value: "10.5k", label: "Sellers active our site" },
-  { icon: DollarSign, value: "33k", label: "Monthly Product Sale", highlight: true },
+  {
+    icon: DollarSign,
+    value: "33k",
+    label: "Monthly Product Sale",
+    highlight: true,
+  },
   { icon: ShoppingBag, value: "45.5k", label: "Customer active in our site" },
   { icon: Coins, value: "25k", label: "Annual gross sale in our site" },
-]
+];
 
 const team = [
   {
@@ -27,7 +40,7 @@ const team = [
     role: "Product Designer",
     image: "/Will-Smith.png?height=400&width=350",
   },
-]
+];
 
 export default function AboutPage() {
   return (
@@ -35,31 +48,42 @@ export default function AboutPage() {
       <Header />
       <main>
         <div className="container">
-          <CustomBreadcrumb items={[{ label: "Home", href: "/" }, { label: "About" }]} />
+          <CustomBreadcrumb
+            items={[{ label: "Home", href: "/" }, { label: "About" }]}
+          />
         </div>
-     
+
         {/* Our Story */}
         <section className="container py-16">
           <div className="flex flex-col lg:flex-row items-center gap-16">
             <div className="flex-1 max-w-xl">
-              <h1 className="text-4xl md:text-5xl font-semibold mb-8">Our Story</h1>
+              <h1 className="text-4xl md:text-5xl font-semibold mb-8">
+                Our Story
+              </h1>
               <p className=" mb-6 leading-relaxed">
-                Launched in 2015, Exclusive is South Asia's premier online shopping marketplace with an active presence
-                in Bangladesh. Supported by wide range of tailored marketing, data and service solutions, Exclusive has
-                10,500 sellers and 300 brands and serves 3 millions customers across the region.
+                Launched in 2015, Exclusive is South Asia's premier online
+                shopping marketplace with an active presence in Bangladesh.
+                Supported by wide range of tailored marketing, data and service
+                solutions, Exclusive has 10,500 sellers and 300 brands and
+                serves 3 millions customers across the region.
               </p>
               <p className="leading-relaxed">
-                Exclusive has more than 1 Million products to offer, growing at a very fast pace. Exclusive offers a
-                diverse assortment in categories ranging from consumer.
+                Exclusive has more than 100 Million products to offer, growing
+                at a very fast pace. Exclusive offers a diverse assortment in
+                categories ranging from consumer.
               </p>
             </div>
             <div className="flex-1">
-              <img src="/Side Image.png?height=500&width=600" alt="About Exclusive" className="w-full rounded" />
+              <img
+                src="/Side Image.png?height=500&width=600"
+                alt="About Exclusive"
+                className="w-full rounded"
+              />
             </div>
           </div>
         </section>
 
-        <span className="mb-20 block border-border"/>
+        <span className="mb-20 block border-border" />
 
         {/* Stats */}
         <section className="container py-16">
@@ -75,7 +99,9 @@ export default function AboutPage() {
               >
                 <div
                   className={`w-20 h-20 rounded-full mx-auto mb-4 flex items-center justify-center ${
-                    stat.highlight ? "bg-background/20" : "bg-muted group-hover:bg-background/20"
+                    stat.highlight
+                      ? "bg-background/20"
+                      : "bg-muted group-hover:bg-background/20"
                   }`}
                 >
                   <div
@@ -99,8 +125,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <span className="mb-20 block border-border"/>
-
+        <span className="mb-20 block border-border" />
 
         {/* Team */}
         <section className="container py-16">
@@ -137,20 +162,21 @@ export default function AboutPage() {
               <button
                 key={dot}
                 className={`w-3 h-3 rounded-full transition-colors ${
-                  idx === 2 ? "bg-primary ring-2 ring-primary ring-offset-2" : "bg-muted hover:bg-foreground"
+                  idx === 2
+                    ? "bg-primary ring-2 ring-primary ring-offset-2"
+                    : "bg-muted hover:bg-foreground"
                 }`}
               />
             ))}
           </div>
         </section>
-        <span className="mb-20 block border-border"/>
-
+        <span className="mb-20 block border-border" />
 
         {/* Services */}
         <Services />
-        <span className="mb-20 block border-border"/>
+        <span className="mb-20 block border-border" />
       </main>
       <Footer />
     </>
-  )
+  );
 }
