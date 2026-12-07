@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: 'standalone',
   // Disables the development indicator overlay (the small status icon 
   // in the bottom right corner) when running `next dev`.
   // We are now using the simplest boolean syntax (devIndicators: false) 

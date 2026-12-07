@@ -1,10 +1,11 @@
 import type React from "react"
 import type { Metadata } from "next"
 import { Poppins, Inter } from "next/font/google"
-import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
 import { AppProvider } from "@/lib/store"
 import { Toaster } from 'react-hot-toast'
+
+const Analytics = () => null
 
 const poppins = Poppins({
   subsets: ["latin"],
